@@ -1,0 +1,199 @@
+{
+  "hero_section": {
+    "main_hero": {
+      "prompt": "A modern, clean illustration showing a person speaking into a microphone with speech bubbles containing natural language queries like 'Show me top donors' and 'Revenue by month', transforming into SQL code and then into beautiful data visualizations and charts. The scene should be bright, professional, with a tech-forward aesthetic. Include elements like database icons, chart elements, and a clean dashboard interface. Style: modern flat design with subtle gradients, blue and green color palette.",
+      "style": "modern flat design, clean lines, professional, tech-forward",
+      "colors": "blue and green palette with white backgrounds",
+      "dimensions": "1200x600px",
+      "usage": "Main hero banner"
+    },
+    "alternative_hero": {
+      "prompt": "Split-screen illustration showing the transformation from natural language to insights. Left side: A person typing 'Find all customers from last quarter' on a laptop. Right side: Beautiful charts, graphs, and data tables appearing instantly. The transformation is shown with flowing arrows and light effects. Include database symbols, SQL code snippets, and modern dashboard elements.",
+      "style": "split-screen composition, flowing transitions, modern UI elements",
+      "colors": "gradient from blue to green, clean whites",
+      "dimensions": "1200x600px",
+      "usage": "Alternative hero option"
+    }
+  },
+  "features_section": {
+    "natural_language_sql": {
+      "prompt": "Illustration showing a conversation interface where a user types 'Show me sales data for Q3' and it transforms into SQL code with syntax highlighting. The SQL then executes and shows results in a table format. Include elements like: speech-to-text waves, code editor with syntax highlighting, database connection symbols, and data flowing from query to results. Style: modern, clean, with a focus on the transformation process.",
+      "style": "conversational interface, code transformation, data flow",
+      "colors": "blue primary, green accents, code syntax colors",
+      "dimensions": "800x600px",
+      "usage": "Natural Language to SQL feature highlight"
+    },
+    "dashboard_creation": {
+      "prompt": "Illustration showing drag-and-drop dashboard creation. A person dragging chart elements from a sidebar onto a dashboard canvas. Show multiple chart types (bar charts, pie charts, tables) being arranged in a grid layout. Include visual elements like: drag handles, drop zones, chart previews, and a clean dashboard interface. The scene should convey ease of use and flexibility.",
+      "style": "drag-and-drop interface, grid layout, interactive elements",
+      "colors": "modern dashboard colors, blue/gray palette",
+      "dimensions": "800x600px",
+      "usage": "Dashboard creation feature"
+    },
+    "report_generation": {
+      "prompt": "Illustration showing automated report generation. A clock showing time savings, with reports being generated automatically from data sources. Show elements like: PDF documents being created, email notifications, scheduled reports, and various chart types. Include icons for automation, time savings, and professional reporting. The scene should convey speed and efficiency.",
+      "style": "automation theme, time-saving elements, professional reports",
+      "colors": "green for efficiency, blue for technology",
+      "dimensions": "800x600px",
+      "usage": "Report generation feature"
+    },
+    "data_visualization": {
+      "prompt": "Illustration showing various data visualization types: bar charts, line graphs, pie charts, tables, and heatmaps. The visualizations should be modern, clean, and professional. Include elements like: data points, trend lines, interactive elements, and a cohesive design system. Show how different data types can be represented effectively.",
+      "style": "modern data visualization, clean charts, professional",
+      "colors": "data visualization color palette, accessible colors",
+      "dimensions": "800x600px",
+      "usage": "Data visualization capabilities"
+    }
+  },
+  "benefits_section": {
+    "time_savings": {
+      "prompt": "Illustration showing time savings concept. A clock with hours being saved, showing before/after scenarios. Before: Person manually creating reports, writing SQL, building charts. After: Person using natural language, getting instant results. Include elements like: time indicators, efficiency metrics, and the contrast between manual and automated processes.",
+      "style": "before/after comparison, time-focused, efficiency theme",
+      "colors": "contrasting colors for before/after, green for savings",
+      "dimensions": "600x400px",
+      "usage": "Time savings benefit"
+    },
+    "no_code_required": {
+      "prompt": "Illustration showing 'No Code Required' concept. A person without technical background successfully creating reports and dashboards using natural language. Show the person speaking into a device, with complex technical elements (code, databases, servers) being handled automatically in the background. Include elements like: speech bubbles, automated processes, and happy users.",
+      "style": "user-friendly, accessible, no technical barriers",
+      "colors": "friendly, approachable colors, blue and green",
+      "dimensions": "600x400px",
+      "usage": "No code required benefit"
+    },
+    "instant_insights": {
+      "prompt": "Illustration showing instant insights generation. A lightbulb moment with data flowing and transforming into actionable insights. Show elements like: data streams, insight bubbles, decision-making symbols, and the 'aha moment' of understanding data. Include visual metaphors for speed, clarity, and understanding.",
+      "style": "lightbulb moment, data transformation, insight generation",
+      "colors": "bright, illuminating colors, yellow/orange accents",
+      "dimensions": "600x400px",
+      "usage": "Instant insights benefit"
+    }
+  },
+  "use_cases": {
+    "business_analytics": {
+      "prompt": "Illustration showing business analytics use case. A business professional analyzing sales data, customer metrics, and performance indicators. Show elements like: business charts, KPI dashboards, executive reports, and data-driven decision making. Include business context like office environment, professional attire, and business metrics.",
+      "style": "business professional, corporate environment, analytics focus",
+      "colors": "professional business colors, blue and gray",
+      "dimensions": "600x400px",
+      "usage": "Business analytics use case"
+    },
+    "financial_reporting": {
+      "prompt": "Illustration showing financial reporting use case. Financial data being transformed into reports, charts showing revenue, expenses, and financial trends. Include elements like: financial charts, currency symbols, financial statements, and professional financial reporting. Show the accuracy and reliability of financial data visualization.",
+      "style": "financial professional, precise, accurate reporting",
+      "colors": "financial colors, green for money, professional tones",
+      "dimensions": "600x400px",
+      "usage": "Financial reporting use case"
+    },
+    "marketing_analytics": {
+      "prompt": "Illustration showing marketing analytics use case. Marketing data including campaign performance, customer engagement, and ROI metrics. Show elements like: marketing charts, campaign data, social media metrics, and marketing dashboards. Include visual elements that represent marketing activities and their measurement.",
+      "style": "marketing focused, campaign data, engagement metrics",
+      "colors": "marketing colors, vibrant but professional",
+      "dimensions": "600x400px",
+      "usage": "Marketing analytics use case"
+    }
+  },
+  "technical_section": {
+    "ai_powered": {
+      "prompt": "Illustration showing AI-powered natural language processing. A brain or AI symbol processing natural language queries and converting them to SQL. Show elements like: neural networks, language processing, machine learning symbols, and the intelligence behind the system. Include visual metaphors for AI, learning, and intelligent processing.",
+      "style": "AI/tech focused, neural networks, intelligent processing",
+      "colors": "AI colors, blue and purple gradients, tech aesthetic",
+      "dimensions": "600x400px",
+      "usage": "AI-powered technology highlight"
+    },
+    "secure_data": {
+      "prompt": "Illustration showing data security and privacy. A shield protecting data, with secure connections and encrypted data flows. Show elements like: security shields, lock icons, encrypted data streams, and secure database connections. Include visual metaphors for protection, security, and trust.",
+      "style": "security focused, protective elements, trust indicators",
+      "colors": "security colors, blue and green for trust",
+      "dimensions": "600x400px",
+      "usage": "Data security feature"
+    },
+    "integration": {
+      "prompt": "Illustration showing system integration capabilities. Various data sources (databases, APIs, files) connecting to SARA. Show elements like: connection lines, data sources, integration points, and seamless data flow. Include icons for different data sources and connection types.",
+      "style": "integration focused, connection points, data flow",
+      "colors": "integration colors, connection lines, source diversity",
+      "dimensions": "600x400px",
+      "usage": "System integration capabilities"
+    }
+  },
+  "testimonials_section": {
+    "customer_success": {
+      "prompt": "Illustration showing customer success and satisfaction. Happy customers using SARA, with success metrics and positive outcomes. Show elements like: satisfied users, success indicators, improved workflows, and positive results. Include visual elements that convey satisfaction and success.",
+      "style": "customer success, satisfaction, positive outcomes",
+      "colors": "positive colors, green for success, friendly tones",
+      "dimensions": "600x400px",
+      "usage": "Customer success stories"
+    }
+  },
+  "cta_section": {
+    "get_started": {
+      "prompt": "Illustration for call-to-action section. A person taking the first step with SARA, showing the beginning of their journey. Include elements like: starting point, progress indicators, and the path forward. Show the ease of getting started and the positive outcomes ahead.",
+      "style": "action-oriented, starting journey, positive forward motion",
+      "colors": "CTA colors, action-oriented, blue and green",
+      "dimensions": "800x400px",
+      "usage": "Get started call-to-action"
+    }
+  },
+  "background_elements": {
+    "abstract_data": {
+      "prompt": "Abstract background illustration with data elements. Flowing data streams, subtle chart elements, and geometric shapes representing data flow. Should be subtle and not compete with main content. Include elements like: flowing lines, data points, subtle grid patterns, and modern geometric shapes.",
+      "style": "abstract, subtle, background elements",
+      "colors": "very light, subtle colors, not competing with content",
+      "dimensions": "1920x1080px",
+      "usage": "Background elements for sections"
+    },
+    "tech_patterns": {
+      "prompt": "Subtle tech patterns for backgrounds. Modern geometric patterns, subtle grid systems, and tech-inspired elements. Should be very light and not distracting. Include elements like: subtle grids, geometric patterns, tech-inspired shapes, and modern design elements.",
+      "style": "tech patterns, geometric, subtle background",
+      "colors": "very light, subtle, professional",
+      "dimensions": "1920x1080px",
+      "usage": "Background patterns for tech sections"
+    }
+  },
+  "icons_and_elements": {
+    "sql_icon": {
+      "prompt": "Modern icon representing SQL and database queries. Clean, simple design that works at small sizes. Include elements like: database symbol, query arrows, and SQL representation. Should be recognizable and professional.",
+      "style": "icon design, clean, simple, scalable",
+      "colors": "blue primary, clean and professional",
+      "dimensions": "64x64px, 128x128px, 256x256px",
+      "usage": "SQL feature icon"
+    },
+    "dashboard_icon": {
+      "prompt": "Modern icon representing dashboards and data visualization. Clean design showing dashboard elements like charts, tables, and data points. Should be recognizable and work well at various sizes.",
+      "style": "icon design, dashboard elements, clean",
+      "colors": "blue and green, professional",
+      "dimensions": "64x64px, 128x128px, 256x256px",
+      "usage": "Dashboard feature icon"
+    },
+    "ai_icon": {
+      "prompt": "Modern icon representing AI and machine learning. Clean design showing AI elements like neural networks, brain, or intelligent processing. Should be modern and tech-forward.",
+      "style": "AI icon, modern, tech-forward",
+      "colors": "blue and purple, AI aesthetic",
+      "dimensions": "64x64px, 128x128px, 256x256px",
+      "usage": "AI feature icon"
+    }
+  },
+  "image_generation_notes": {
+    "style_guidelines": [
+      "Use modern, clean design aesthetic",
+      "Maintain consistency in color palette (blue primary, green secondary)",
+      "Focus on professional, business-appropriate imagery",
+      "Ensure accessibility with good contrast ratios",
+      "Use scalable vector-style illustrations when possible",
+      "Maintain brand consistency across all images"
+    ],
+    "technical_requirements": [
+      "High resolution for web use (minimum 2x for retina displays)",
+      "Optimized file sizes for web performance",
+      "Consistent aspect ratios within each section",
+      "Multiple sizes for responsive design",
+      "WebP format for modern browsers, PNG fallback"
+    ],
+    "content_guidelines": [
+      "Focus on the transformation from natural language to insights",
+      "Highlight ease of use and no-code approach",
+      "Emphasize speed and efficiency",
+      "Show professional, business-focused scenarios",
+      "Include diverse, inclusive representation",
+      "Avoid overly technical jargon in visuals"
+    ]
+  }
+}
